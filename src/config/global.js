@@ -1,8 +1,9 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Aplicación normativa y medidas de seguridad en Misión Médica',
+    Description:
+      'El componente formativo aborda los fundamentos conceptuales, normativos y éticos de la Misión Médica, orientados a la protección del personal sanitario, los pacientes, las instalaciones y los medios de transporte. Integra el estudio del Derecho Internacional Humanitario, los derechos humanos, la normativa vigente y el uso adecuado de los emblemas, así como las medidas de seguridad, la prevención de riesgos por minas antipersonal y los mecanismos de reporte y respuesta institucional, con el fin de fortalecer la actuación segura, la coordinación intersectorial y la continuidad de los servicios de salud en contextos de conflicto armado y violencia.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
       {
