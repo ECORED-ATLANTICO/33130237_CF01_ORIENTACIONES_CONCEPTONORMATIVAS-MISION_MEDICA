@@ -73,12 +73,22 @@
     .tabs-a__tab
       &:hover, &:active, &:focus
         background-color: $color-acento-botones
-        color: textColor($color-acento-botones)
+        color: $color-sistema-texto
       &__selected
         background-color: $color-acento-botones
-        color: textColor($color-acento-botones)
+        color: $color-sistema-texto
         &:before
           background-color: $color-acento-botones
+  &.color-terciario
+    .tabs-a__tab
+      &:hover, &:active, &:focus
+        background-color: $color-terciario
+        color: textColor($color-terciario)
+      &__selected
+        background-color: $color-terciario
+        color: textColor($color-terciario)
+        &:before
+          background-color: $color-terciario
 
 @keyframes tab-content-active
   0%

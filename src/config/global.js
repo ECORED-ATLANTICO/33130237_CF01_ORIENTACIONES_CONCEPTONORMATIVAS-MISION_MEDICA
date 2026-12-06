@@ -32,13 +32,33 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Misión médica',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Concepto',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Elementos',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Deberes',
+            hash: 't_1_3',
+          },
+          {
+            numero: '1.4',
+            titulo: 'Derechos',
+            hash: 't_1_4',
+          },
+          {
+            numero: '1.5',
+            titulo: 'Principios y valores éticos',
+            hash: 't_1_5',
           },
         ],
       },
@@ -46,25 +66,104 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Normatividad vigente de la Misión Medica',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '2.1',
+            titulo: 'Derecho Internacional Humanitario',
+            hash: 't_2_1',
+          },
+          {
+            numero: '2.2',
+            titulo: 'Derechos Humanos',
+            hash: 't_2_2',
+          },
+          {
+            numero: '2.3',
+            titulo:
+              'Marco normativo internacional y nacional de la Misión Médica',
+            hash: 't_2_3',
+          },
+        ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Grafismo de misión médica',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '3.1',
+            titulo: 'Concepto',
+            hash: 't_3_1',
+          },
+          {
+            numero: '3.2',
+            titulo: 'Emblemas',
+            hash: 't_3_2',
+          },
+          {
+            numero: '3.3',
+            titulo: 'Características',
+            hash: 't_3_3',
+          },
+          {
+            numero: '3.4',
+            titulo: 'Especificaciones del emblema',
+            hash: 't_3_4',
+          },
+          {
+            numero: '3.5',
+            titulo: 'Usos',
+            hash: 't_3_5',
+          },
+        ],
       },
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Tema 4',
+        titulo: 'Medidas de protección y mecanismos de reporte',
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Concepto',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Recomendaciones de seguridad',
+            hash: 't_4_2',
+          },
+          {
+            numero: '4.3',
+            titulo: 'Comportamientos seguros',
+            hash: 't_4_3',
+          },
+          {
+            numero: '4.4',
+            titulo: 'Educación en el Riesgo de Minas (ERM)',
+            hash: 't_4_4',
+          },
+        ],
         desarrolloContenidos: true,
       },
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: 'Tema 5',
+        titulo: 'Mesas intersectoriales de Misión Médica',
+        subMenu: [
+          {
+            numero: '5.1',
+            titulo: 'Concepto',
+            hash: 't_5_1',
+          },
+          {
+            numero: '5.2',
+            titulo: 'Ruta de respuesta de la Misión Médica',
+            hash: 't_5_2',
+          },
+        ],
         desarrolloContenidos: true,
       },
     ],

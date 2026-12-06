@@ -57,7 +57,111 @@ figcaption, table caption
 /***CUSTOM STYLES***/
 /**************************************************************/
 
+.banner-text
+  position: relative
+  border-radius: 10px
+  padding: 20px
+  margin-top: -30px
+  background-color: $white
+  @media screen and (min-width: $bp-min-md)
+    padding: 20px 30px
+    margin-top: -80px 
+    
+.bg-primario-p10
+  background-color: $color-primario-p10
 .bg-terciario-t10
   background-color: $color-terciario-t10
-  
- 
+.bg-contenido-a5
+  background-color: $color-acento-contenido-a5
+
+.imgw-100
+  width: 100px
+  margin: 0 auto
+
+.tabs-a__tab
+  background-color: $color-terciario
+
+.tabs-a
+  @media screen and (min-width: $bp-min-lg)
+    .col-lg-4.col-xl-3
+      width: 38% !important
+    .col-lg-8.col-xl-9
+      width: 62% !important
+
+.bg-slider
+  background: url('../assets/curso/common/bg-slider.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.bg-audio
+  background: url('../assets/curso/common/bg-audio.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.tarjeta-audio
+  background-color: $white
+  &__texto
+    color: $color-sistema-texto !important
+
+  .tarjeta-audio__input input[type=range]
+    background-color: $color-acento-contenido !important
+
+  .audio__btn
+    background-color: $color-acento-botones !important
+
+  &__tiempo
+    color: $color-sistema-texto !important
+
+.slyder-a
+  &__btn--sigt, &__btn--atrs
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+
+  .slyder-a__bullets__item
+    background-color: $color-secundario
+    border-color: $color-secundario
+
+.slyder-f
+  align-items: center
+  border-radius: 20px
+
+  &__slyde
+    padding: 10px !important
+
+  .slyder-f__main
+    width: 70%
+
+    @media (min-width: 769px)
+      width: 80%
+
+.slyder-f__btn
+  height: 46px
+  width: 46px
+  max-width: 46px
+  background-color: $color-acento-botones
+  border-radius: 50%
+  padding: 0 !important
+  margin: 0 auto
+  .fa-chevron-left
+    font-size: 18px
+  .fa-chevron-right
+    font-size: 18px
+
+.z-2
+  z-index: 2
+  position: relative
+
+.fullwidth-bg
+  display: none
+  @media screen and (min-width: 768px)
+    display: block
+  position: relative
+  z-index: 0
+
+  &--1::after
+    top: 50px
+    left: -55px
+    position: absolute
+    content: url('../assets/curso/common/bg-1.png')
