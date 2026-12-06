@@ -93,6 +93,8 @@ figcaption, table caption
   background-size: cover
   background-position: center
   background-repeat: no-repeat
+  &--2
+    background-image: url('../assets/curso/common/bg-slider-2.png')
 
 .bg-audio
   background: url('../assets/curso/common/bg-audio.png')
@@ -165,3 +167,26 @@ figcaption, table caption
     left: -55px
     position: absolute
     content: url('../assets/curso/common/bg-1.png')
+
+.titulo-con-imagen
+  display: flex
+  align-items: center
+  position: relative
+.titulo-con-imagen__fondo
+  background: linear-gradient(90deg,rgba(254, 237, 237, 0.98) 0%, rgba(253, 188, 188, 1) 100%);
+  border-radius: 20px
+  padding: 8px 20px
+  display: inline-flex
+  align-items: center
+.titulo-con-imagen__imagen
+  position: absolute
+  left: -10px
+  width: 75px
+.titulo-con-imagen__texto
+  margin: 0
+  padding-left: 55px
+
+.tabs-c__content-item
+  background-color: #F7F7F7
+.tabs-c__header
+  margin-bottom: 0 !important

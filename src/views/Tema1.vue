@@ -181,23 +181,6 @@
         img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema1/11.png", alt="La figura presenta los principios y valores éticos que orientan la actuación del personal sanitario, destacando su importancia en la toma de decisiones y en la prestación de servicios de salud. A través de siete elementos relacionados, se resaltan las conductas y compromisos que favorecen una atención responsable, equitativa y humanizada. En conjunto, la información permite comprender cómo estos fundamentos fortalecen el ejercicio profesional, la confianza de los pacientes y el respeto durante la atención sanitaria.")
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-      
-
 </template>
 
 <script>
