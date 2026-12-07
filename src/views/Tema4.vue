@@ -267,37 +267,6 @@
     .bg-primario-p10.p-4.rounded-5.py-3
       p.mb-0 Este ejercicio permite integrar las nueve lecciones mediante decisiones preventivas relacionadas con situaciones que pueden presentarse durante la prestación de servicios de salud. 
     
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </template>
 
 <script>

@@ -415,23 +415,6 @@
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </template>
 
 <script>
