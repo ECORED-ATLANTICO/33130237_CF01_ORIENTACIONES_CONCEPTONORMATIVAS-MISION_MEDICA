@@ -144,7 +144,12 @@
     #t_3_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.4 Especificaciones del emblema 
 
-    p.mb-5.z-2 El emblema de la Misión Médica en Colombia debe conservar unas características gráficas uniformes que faciliten su identificación y eviten modificaciones que puedan generar confusión. La Resolución 4481 de 2012 establece las especificaciones de diseño y utilización, complementadas por las orientaciones de la Circular 031 de 2025 del Ministerio de Salud y Protección Social, como se muestra a continuación: 
+    .bloque-texto-g.color-terciario.p-3.p-sm-4.p-md-5.mb-5.z-2
+      .bloque-texto-g__img(
+        :style="{'background-image': `url(${require_src('@/assets/curso/tema3/2.png')})`}"
+      )
+      .bloque-texto-g__texto.p-4
+        p.mb-0 El emblema de la Misión Médica en Colombia debe conservar unas características gráficas uniformes que faciliten su identificación y eviten modificaciones que puedan generar confusión. La Resolución 4481 de 2012 establece las especificaciones de diseño y utilización, complementadas por las orientaciones de la Circular 031 de 2025 del Ministerio de Salud y Protección Social, como se muestra a continuación: 
 
     .row.justify-content-center.align-items-center.z-2
       .col-xl-10

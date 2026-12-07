@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Fortaleciendo la planeación estratégica',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de los conceptos, principios y relaciones desarrollados en el Componente Formativo, mediante la identificación, comprensión y aplicación conceptual de los fundamentos de la aplicación normativa y medidas de seguridad en Misión Médica',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,477 +30,671 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuáles de los siguientes elementos forman parte de la Misión Médica?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Solo los hospitales públicos y sus directivos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
+              texto: 'Únicamente las ambulancias y los medicamentos.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
+              texto:
+                'El personal, las unidades, las actividades y los transportes sanitarios.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Exclusivamente los médicos de atención de urgencias.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La Misión Médica comprende personas, instalaciones, actividades y medios destinados a la atención sanitaria.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'Durante una emergencia, ¿qué criterio debe orientar la atención de dos personas heridas de distintos grupos?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
+              texto: 'Priorizar la gravedad clínica sin discriminación.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Atender primero a quien pertenezca al grupo mayoritario.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Esperar instrucciones de los grupos involucrados.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Atender según la condición económica del paciente.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La imparcialidad exige atender según las necesidades médicas y sin discriminación.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            '¿Cuál de las siguientes actuaciones constituye un derecho del personal sanitario?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto: 'Utilizar cualquier emblema sin autorización.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Suspender la atención para apoyar hostilidades.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Divulgar historias clínicas sin justificación.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
+              texto:
+                'Prestar atención conforme a la ética profesional sin ser sancionado por ello.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La atención sanitaria ética está protegida, independientemente de quién reciba la asistencia.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué principio ético exige respetar las decisiones informadas de cada paciente?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Beneficencia.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
+              texto: 'Autonomía.',
               esCorrecta: true,
             },
             {
+              id: 'c',
+              texto: 'Neutralidad.',
+              esCorrecta: false,
+            },
+            {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Integridad.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La autonomía reconoce el derecho del paciente a tomar decisiones informadas sobre su atención.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿En cuál de las siguientes situaciones se aplica el Derecho Internacional Humanitario?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'En cualquier discusión entre particulares.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'En un conflicto armado internacional o no internacional.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'En toda manifestación pacífica.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'En toda emergencia sanitaria sin conflicto armado.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El DIH regula los conflictos armados; los derechos humanos rigen de manera más amplia.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué principio del DIH exige diferenciar a la población civil de los combatientes?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'Confidencialidad.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto: 'Autonomía.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Solidaridad.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
+              texto: 'Distinción.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La distinción obliga a diferenciar personas y bienes civiles de objetivos militares.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Cuál norma colombiana adopta el Manual de Misión Médica y regula su emblema?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
+              texto: 'Resolución 4481 de 2012.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'Resolución 1020 de 2002, actualmente vigente.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto: 'Ley 1751 de 2015, sobre identificación gráfica.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Decreto 780 de 2016, exclusivamente sobre emblemas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La Resolución 4481 de 2012 adoptó el Manual de Misión Médica y derogó la Resolución 1020 de 2002.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué diferencia la aplicación de los derechos humanos de la del DIH?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Ambos se aplican únicamente durante guerras internacionales.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'El DIH rige solo en hospitales y los derechos humanos solo en escuelas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Los derechos humanos rigen en todo momento; el DIH se aplica durante conflictos armados.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Los derechos humanos dejan de existir cuando comienza un conflicto.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! Los derechos humanos mantienen su vigencia en paz y conflicto; el DIH se activa en conflictos armados.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuáles son los tres emblemas protectores reconocidos internacionalmente por el DIH?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Cruz blanca, círculo azul y rectángulo rojo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Cruz roja, escudo nacional y bandera blanca.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Media luna azul, cruz verde y cristal blanco.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cruz roja, media luna roja y cristal rojo.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! Estos tres emblemas internacionales tienen el mismo valor protector cuando se utilizan conforme a las normas.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué elemento distingue visualmente al emblema colombiano de Misión Médica?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Una cruz roja sin texto sobre fondo blanco.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Un rectángulo rojo con círculo azul, cruz blanca y texto «MISIÓN MÉDICA».',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Una media luna roja encerrada en un círculo blanco.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Un cristal rojo con letras azules en su interior.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El distintivo colombiano conserva elementos gráficos y tipográficos establecidos en el Manual.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Cómo debe utilizarse el emblema de Misión Médica?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto:
+                'Solo en personal, instalaciones o recursos sanitarios autorizados.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'En cualquier vehículo para facilitar el tránsito.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'En publicidad comercial de medicamentos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'En actividades políticas para darles visibilidad.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El uso del emblema requiere autorización y debe respetar su finalidad sanitaria.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál afirmación sobre el emblema y la protección sanitaria es correcta?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Sin emblema desaparecen todos los derechos del paciente.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'El símbolo garantiza seguridad absoluta en cualquier circunstancia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La protección jurídica no depende únicamente de portar un distintivo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'El uso del emblema permite participar en hostilidades.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El emblema facilita la identificación, pero la protección deriva de las normas aplicables.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Antes de realizar una brigada de salud en una zona con alertas de violencia, ¿qué debe hacerse?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Salir sin informar para evitar retrasos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Evaluar las amenazas y planificar rutas y comunicaciones.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Elegir atajos desconocidos para llegar antes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Difundir públicamente la ruta exacta del equipo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La prevención empieza con evaluación de riesgos, planificación y comunicación institucional.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Si una persona amenaza verbalmente al equipo sanitario, ¿qué comportamiento es más adecuado?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Responder con amenazas para disuadirla.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Grabarla y divulgar el video inmediatamente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Ignorar la situación y continuar sin avisar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Mantener la calma, evitar confrontaciones y seguir el protocolo.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El autocontrol y los procedimientos institucionales ayudan a reducir la exposición al riesgo.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Qué debe hacerse al observar un objeto sospechoso en una zona con riesgo de minas?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Moverlo con una herramienta para revisar su forma.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Acercarse para fotografiar sus componentes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'No acercarse ni tocarlo y reportar desde un lugar seguro.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Pedir a un habitante que lo retire del camino.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! Ante objetos sospechosos se debe evitar toda manipulación o aproximación y comunicar el riesgo.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Cuál es el orden de los tres momentos de la ruta pedagógica de Educación en el Riesgo de Minas?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Reconocer amenazas, identificar riesgos y adoptar comportamientos seguros.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Identificar culpables, inspeccionar objetos y realizar desactivaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Atender víctimas, retirar explosivos y señalizar recorridos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Practicar rescates, buscar artefactos y elaborar inventarios.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La ERM fortalece progresivamente el reconocimiento, la valoración de riesgos y el autocuidado.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
+          texto:
+            'Al conocer que una ruta rural ha sido utilizada muchas veces sin accidentes, ¿qué conclusión es válida?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Debe considerarse segura por la ausencia de accidentes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Puede utilizarse sin comunicar el desplazamiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La ausencia de señalización elimina el riesgo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'No puede considerarse segura sin información y evaluación confiables.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! El uso habitual de un camino no demuestra que esté libre de artefactos explosivos.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            'Si se reporta una víctima dentro de una zona posiblemente contaminada por minas, ¿qué procede?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Entrar de inmediato sin valorar los riesgos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Enviar a cualquier acompañante a retirar a la víctima.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'No ingresar de manera improvisada y activar la respuesta especializada.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Buscar y mover primero los artefactos sospechosos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La asistencia debe coordinarse sin exponer a otras personas a un segundo accidente.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Cuál es el propósito de las mesas intersectoriales de Misión Médica?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Reemplazar al personal médico en la atención clínica.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Articular entidades para prevenir incidentes y apoyar respuestas institucionales.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Autorizar la participación sanitaria en hostilidades.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Sustituir todos los mecanismos oficiales de reporte.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! Las mesas intersectoriales fortalecen la coordinación y el seguimiento, sin sustituir la atención inmediata.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto:
+            'Tras una amenaza contra una ambulancia, ¿cuál es una secuencia adecuada de respuesta?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Proteger, comunicar, registrar, coordinar y hacer seguimiento.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Publicar la amenaza, continuar el trayecto y reportar al final.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Esperar a que sesione la mesa intersectorial antes de actuar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Priorizar los trámites antes que la seguridad de los pacientes.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Ha acertado la respuesta! La ruta de respuesta prioriza la protección inmediata y el reporte oportuno, seguidos de coordinación y seguimiento.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        '¡Excelente! Has demostrado una comprensión adecuada de los contenidos de Misión Médica. Continúa aplicando estas orientaciones en situaciones de aprendizaje y práctica segura.',
       mensaje_final_reprobado:
         'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
     },
   }),
 }
