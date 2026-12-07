@@ -49,7 +49,7 @@
 
     .row.justify-content-center.mb-4.align-items-center.z-2
       .col-lg-8
-        .bg-audio.rounded-4.px-4.py-4.py-lg-0
+        .bg-audio.rounded-4.p-4.py-xl-0
           .row.align-items-center.justify-content-center
             .col-8.col-sm-4
               figure

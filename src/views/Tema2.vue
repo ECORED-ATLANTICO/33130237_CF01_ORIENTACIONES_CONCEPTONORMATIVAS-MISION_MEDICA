@@ -257,8 +257,162 @@
     .bg-contenido-a5.p-4.py-3.rounded-4.mb-5
       p.mb-0.text-center Los instrumentos internacionales establecen obligaciones para los Estados y las partes en conflicto, orientadas a proteger a las personas afectadas por las hostilidades y garantizar el respeto por la asistencia sanitaria. 
 
+    .row.justify-content-center
+      .col-xl-10
+        .titulo-sexto.color-acento-contenido.mb-4
+          h5 Tabla 3.
+          span Instrumentos internacionales
+        .tabla-a.color-acento-contenido.tabla-a--text-left.mb-5
+          table
+            thead
+              tr(style="background-color: #F3F6FE")
+                th Instrumento 
+                th(colspan="3") Finalidad y aplicación en la Misión Médica 
+            tbody
+              tr(style="background-color: #FFFFFF")
+                td #[strong Convenios de Ginebra de 1949]
+                td(colspan="3") Establecen normas para proteger a las personas afectadas por los conflictos armados, incluidos los heridos, enfermos, personal sanitario y unidades médicas. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Protocolo adicional I de 1977]
+                td(colspan="3") Amplía la protección de las víctimas de conflictos armados internacionales y establece garantías para el personal, las unidades y los transportes sanitarios. 
+              tr(style="background-color: #FFFFFF")
+                td #[strong Protocolo adicional II de 1977]
+                td(colspan="3") Fortalece la protección de las personas durante determinados conflictos armados no internacionales, incluyendo la asistencia y las unidades sanitarias. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Declaración Universal de Derechos Humanos de 1948]
+                td(colspan="3") Reconoce derechos fundamentales relacionados con la vida, la igualdad, la seguridad y la dignidad humana. 
+              tr(style="background-color: #FFFFFF")
+                td #[strong Pacto Internacional de Derechos Económicos, Sociales y Culturales de 1966]
+                td(colspan="3") Reconoce el derecho a disfrutar del más alto nivel posible de salud física y mental y establece obligaciones estatales relacionadas con su garantía. 
 
+    .row.justify-content-center.align-items-center.mb-4.mb-lg-5
+      .col-sm-8.col-lg-5
+        figure
+          img.mb-4.mb-lg-0(src="@/assets/curso/tema2/23.png", alt="" data-aos="zoom-in-down")
+      .col-lg-7
+        p Estos instrumentos tienen distinta naturaleza jurídica: los Convenios y Protocolos son tratados; la Declaración Universal es una declaración internacional. Por tanto, no deben presentarse todos como leyes o resoluciones. 
+        .bg-primario-p10.rounded-4.p-4.py-3
+          p.mb-0 En Colombia, los Convenios de Ginebra fueron aprobados mediante la Ley 5 de 1960 y el Protocolo II mediante la Ley 171 de 1994 
 
+    .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
+      .titulo-con-imagen__fondo
+        img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
+        h3.titulo-con-imagen__texto Leyes nacionales
+
+    p.mb-5 Las leyes establecen disposiciones de obligatorio cumplimiento que permiten incorporar compromisos internacionales, reconocer derechos y definir responsabilidades relacionadas con la protección y prestación de servicios sanitarios. 
+    
+    .row.justify-content-center
+      .col-xl-10
+        .titulo-sexto.color-acento-contenido.mb-4
+          h5 Tabla 4.
+          span Marco normativo en Colombia
+        .tabla-a.color-acento-contenido.tabla-a--text-left.mb-5
+          table
+            thead
+              tr(style="background-color: #F3F6FE")
+                th Ley
+                th(colspan="3") Aplicación en la Misión Médica 
+            tbody
+              tr(style="background-color: #FFFFFF")
+                td #[strong Ley 5 de 1960]
+                td(colspan="3") Aprueba los cuatro Convenios de Ginebra de 1949, fundamentales para la protección de la asistencia sanitaria durante los conflictos armados. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Ley 171 de 1994]
+                td(colspan="3") Aprueba el Protocolo adicional II, relacionado con la protección de las víctimas de conflictos armados no internacionales. 
+              tr(style="background-color: #FFFFFF")
+                td #[strong Ley 599 de 2000]
+                td(colspan="3") Establece delitos contra personas y bienes protegidos por el DIH, incluidos comportamientos que afectan al personal y las instalaciones sanitarias. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Ley 1751 de 2015]
+                td(colspan="3") Reconoce y regula el derecho fundamental a la salud, promoviendo el acceso oportuno, equitativo y de calidad a los servicios sanitarios. 
+
+    .bg-primario-p10.p-4.rounded-4.py-3.mb-5.py-lg-0
+      .row.justify-content-center.align-items-center
+        .col-lg-10
+          p.mb-0 #[strong La Ley 1751 de 2015] es especialmente importante para comprender que la atención de urgencias no debe condicionarse a autorizaciones administrativas previas que impidan su prestación. 
+        .col-lg-2.col-xl-1.d-none.d-lg-block
+          figure
+            img(src="@/assets/curso/tema2/24.png", alt="", data-aos="zoom-in-down")
+
+    .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
+      .titulo-con-imagen__fondo
+        img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
+        h3.titulo-con-imagen__texto Decretos nacionales
+
+    p.mb-5 Los decretos reglamentarios desarrollan disposiciones legales y establecen condiciones para la organización, funcionamiento y prestación de los servicios de salud. 
+
+    .row.justify-content-center
+      .col-xl-10
+        .titulo-sexto.color-acento-contenido.mb-4
+          h5 Tabla 5.
+          span Decretos nacionales
+        .tabla-a.color-acento-contenido.tabla-a--text-left.mb-5
+          table
+            thead
+              tr(style="background-color: #F3F6FE")
+                th Decreto
+                th(colspan="3") Aplicación en la Misión Médica 
+            tbody
+              tr(style="background-color: #FFFFFF")
+                td #[strong Decreto 780 de 2016]
+                td(colspan="3") Compila disposiciones reglamentarias del sector Salud y Protección Social, relacionadas con la prestación de servicios, la atención de urgencias y otros aspectos del sistema sanitario. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Decreto 4747 de 2007]
+                td(colspan="3") Constituye un antecedente de la regulación de las relaciones entre prestadores y responsables del pago, incluidos procedimientos de atención de urgencias y coordinación sanitaria. Sus disposiciones deben consultarse en la normativa compilada y modificada. 
+
+    .fullwidth-bg.fullwidth-bg--1
+    .bg-primario-p10.p-4.rounded-4.py-3.mb-5.py-xl-0.z-2
+      .row.justify-content-center.align-items-center
+        .col-lg-10
+          p.mb-0 #[strong Precisión]: estos decretos son complementarios para comprender la organización y continuidad de la atención sanitaria. No son normas específicas de protección de la Misión Médica durante conflictos armados. El Decreto 780 de 2016 ha recibido múltiples modificaciones y debe consultarse en su versión integrada aplicable. 
+        .col-lg-2.d-none.d-lg-block
+          figure
+            img.imgw-130(src="@/assets/curso/tema2/25.png", alt="", data-aos="zoom-in-down")
+
+    .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
+      .titulo-con-imagen__fondo
+        img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
+        h3.titulo-con-imagen__texto Resoluciones nacionales 
+
+    p.mb-5.z-2 Las resoluciones permiten desarrollar aspectos técnicos, administrativos y operativos relacionados con la identificación, organización y protección de la Misión Médica. 
+
+    .row.justify-content-center.z-2
+      .col-xl-10
+        .titulo-sexto.color-acento-contenido.mb-4
+          h5 Tabla 6.
+          span Resoluciones nacionales
+        .tabla-a.color-acento-contenido.tabla-a--text-left.mb-5
+          table
+            thead
+              tr(style="background-color: #F3F6FE")
+                th Resolución
+                th(colspan="2") Aplicación en la Misión Médica 
+                th Estado
+            tbody
+              tr(style="background-color: #FFFFFF")
+                td #[strong Resolución 4481 de 2012]
+                td(colspan="2") Adopta el Manual de Misión Médica y establece disposiciones sobre identificación, señalización, divulgación y uso del emblema. 
+                td Referencia principal del componente formativo. 
+              tr(style="background-color: #E8EFFE")
+                td #[strong Resolución 1020 de 2002]
+                td(colspan="2") Constituyó un antecedente en la adopción y regulación del emblema de Misión Médica en Colombia. 
+                td Derogada por la Resolución 4481 de 2012. 
+
+    .row.justify-content-center.mb-4.align-items-center.z-2
+      .col-lg-8
+        .bg-audio.rounded-4.p-4.py-xl-0
+          .row.align-items-center.justify-content-center
+            .col-8.col-sm-4
+              figure
+                img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
+            .col-sm-8.col-lg-8
+              h5 ¿Sabías qué?
+              p A continuación, se invita a ir al siguiente pódcast: 
+              TarjetaAudio.mb-3(
+                texto="Misión Médica: cuidar la vida también exige protección"
+                tiempo
+                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                @audio-hover="mostrarIndicadorTarjetaAudio = true")
 
 
 
