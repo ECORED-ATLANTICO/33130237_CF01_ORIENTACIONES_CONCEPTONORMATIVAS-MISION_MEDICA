@@ -50,7 +50,7 @@
       .col-xl-10
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 3.
-          span Emblema de la Misión Medica
+          span Emblema de la Misión Médica
         img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema3/4-mob.png", alt="La figura presenta el emblema oficial de la Misión Médica en Colombia, compuesto por un rectángulo rojo de orientación vertical. En la parte superior se observa un círculo azul que contiene una cruz blanca de brazos iguales, ubicada en el centro. Debajo del símbolo aparece la expresión «MISIÓN MÉDICA», escrita en letras mayúsculas, blancas y distribuidas en dos líneas. Este distintivo permite identificar visualmente al personal, las instalaciones y los recursos destinados a la atención sanitaria, contribuyendo a su reconocimiento, respeto y protección durante el desarrollo de actividades humanitarias, especialmente en situaciones de conflicto armado y violencia.")
         img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema3/4.png", alt="La figura presenta el emblema oficial de la Misión Médica en Colombia, compuesto por un rectángulo rojo de orientación vertical. En la parte superior se observa un círculo azul que contiene una cruz blanca de brazos iguales, ubicada en el centro. Debajo del símbolo aparece la expresión «MISIÓN MÉDICA», escrita en letras mayúsculas, blancas y distribuidas en dos líneas. Este distintivo permite identificar visualmente al personal, las instalaciones y los recursos destinados a la atención sanitaria, contribuyendo a su reconocimiento, respeto y protección durante el desarrollo de actividades humanitarias, especialmente en situaciones de conflicto armado y violencia.")
 
@@ -103,12 +103,12 @@
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow.bg-terciario-t10
-          p.mb-0 El emblema de la Misión Médica cuenta con características gráficas específicas que permiten su identificación y reconocimiento en diferentes escenarios de atención sanitaria. Su diseño responde a criterios de uniformidad, visibilidad y claridad, establecidos en la normativa colombiana para garantizar un uso adecuado y evitar interpretaciones o modificaciones indebidas. A continuación, se presentan los elementos que conforman este distintivo y las especificaciones que deben respetarse para conservar su identidad y finalidad protectora 
+          p.mb-0 El emblema de la Misión Médica cuenta con características gráficas específicas que permiten su identificación y reconocimiento en diferentes escenarios de atención sanitaria. Su diseño responde a criterios de uniformidad, visibilidad y claridad, establecidos en la normativa colombiana para garantizar un uso adecuado y evitar interpretaciones o modificaciones indebidas. A continuación, se presentan los elementos que conforman este distintivo y las especificaciones que deben respetarse para conservar su identidad y finalidad protectora.
 
     .row.justify-content-center
       .col-xl-10
         .titulo-sexto.color-acento-contenido.mb-4
-          h5 Tabla 6.
+          h5 Tabla 7.
           span Características del emblema
         .tabla-a.color-acento-contenido.tabla-a--text-left
           table
@@ -149,13 +149,13 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema3/2.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El emblema de la Misión Médica en Colombia debe conservar unas características gráficas uniformes que faciliten su identificación y eviten modificaciones que puedan generar confusión. La Resolución 4481 de 2012 establece las especificaciones de diseño y utilización, complementadas por las orientaciones de la Circular 031 de 2025 del Ministerio de Salud y Protección Social, como se muestra a continuación: 
+        p.mb-0 El emblema de la Misión Médica en Colombia debe conservar unas características gráficas uniformes que faciliten su identificación y eviten modificaciones que puedan generar confusión. La Resolución 4481 de 2012 establece las especificaciones de diseño y utilización, complementadas por las orientaciones de la Circular 031 de 2025 del Ministerio de Salud y Protección Social, como se representa a continuación: 
 
     .row.justify-content-center.align-items-center.z-2
       .col-xl-10
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 4.
-          span Especificaciones del logo de Misión Medica
+          span Especificaciones del logo de Misión Médica
         img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema3/10-mob.png", alt="La figura presenta las especificaciones gráficas del emblema de la Misión Médica en Colombia, destacando los elementos que permiten conservar su identidad visual y facilitar su reconocimiento. En el centro aparece el distintivo oficial, acompañado de tres apartados que explican las condiciones establecidas para su correcta reproducción. La información resalta la importancia de mantener un diseño uniforme, respetar las proporciones y utilizar los elementos gráficos autorizados. En conjunto, la imagen permite comprender cómo estas especificaciones contribuyen a evitar modificaciones indebidas y favorecen la identificación del personal, las instalaciones y los recursos destinados a la atención sanitaria.")
         img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema3/10.png", alt="La figura presenta las especificaciones gráficas del emblema de la Misión Médica en Colombia, destacando los elementos que permiten conservar su identidad visual y facilitar su reconocimiento. En el centro aparece el distintivo oficial, acompañado de tres apartados que explican las condiciones establecidas para su correcta reproducción. La información resalta la importancia de mantener un diseño uniforme, respetar las proporciones y utilizar los elementos gráficos autorizados. En conjunto, la imagen permite comprender cómo estas especificaciones contribuyen a evitar modificaciones indebidas y favorecen la identificación del personal, las instalaciones y los recursos destinados a la atención sanitaria.")
 

@@ -11,7 +11,7 @@
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow.bg-contenido-a5
-          p.mb-0 El desarrollo de las actividades sanitarias en escenarios de conflicto armado, violencia y situaciones de riesgo exige una preparación adecuada para enfrentar circunstancias que puedan comprometer la integridad del personal de salud y la continuidad de la atención. en estos contextos, resulta fundamental reconocer las posibles amenazas, actuar con prudencia y fortalecer la comunicación entre los diferentes actores involucrados. asimismo, es necesario promover una cultura de prevención, responsabilidad y coordinación institucional que permita responder oportunamente ante situaciones adversas, preservar la vida y garantizar la prestación de los servicios de salud en condiciones de seguridad.
+          p.mb-0 El desarrollo de las actividades sanitarias en escenarios de conflicto armado, violencia y situaciones de riesgo exige una preparación adecuada para enfrentar circunstancias que puedan comprometer la integridad del personal de salud y la continuidad de la atención. En estos contextos, resulta fundamental reconocer las posibles amenazas, actuar con prudencia y fortalecer la comunicación entre los diferentes actores involucrados. Asimismo, es necesario promover una cultura de prevención, responsabilidad y coordinación institucional que permita responder oportunamente ante situaciones adversas, preservar la vida y garantizar la prestación de los servicios de salud en condiciones de seguridad.
 
     separador
     #t_4_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -44,7 +44,7 @@
     .row.justify-content-center.z-2
       .col-xl-10
         .titulo-sexto.color-acento-contenido.mb-4
-          h5 Tabla 7.
+          h5 Tabla 8.
           span Recomendaciones de seguridad
         .tabla-a.color-acento-contenido.tabla-a--text-left.mb-5
           table
@@ -111,8 +111,8 @@
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 5.
           span Comportamientos seguros
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/5-mob.png", alt="La figura muestra una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/5.png", alt="La figura muestra una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/5-mob.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/5.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
 
     separador
     #t_4_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -148,15 +148,15 @@
             div
               h5 ¿Qué son los artefactos explosivos? 
               p.mb-0 Reconocer las minas antipersonales (MAP), las municiones sin explosionar (MSE) y las trampas explosivas (TE) como amenazas capaces de causar lesiones graves o la muerte. 
-              p.mb-0 #[strong Metodología de aprendizaje:] Explicación guiada: presentar definiciones sencillas y ejemplos ilustrados que permitan diferenciar los principales tipos de amenazas, sin manipular objetos reales. 
+              p.mb-0 #[strong Metodología de aprendizaje.] Explicación guiada: presentar definiciones sencillas y ejemplos ilustrados que permitan diferenciar los principales tipos de amenazas, sin manipular objetos reales. 
             div
               h5 ¿Cómo son los artefactos explosivos? 
               p.mb-0 Comprender que estos elementos pueden presentar diferentes formas, tamaños y apariencias, incluso similares a objetos cotidianos. No siempre son visibles ni fáciles de identificar. 
-              p.mb-0 #[strong Metodología de aprendizaje:] Observación de imágenes: utilizar fotografías o ilustraciones para comprender que la apariencia de un objeto no permite determinar si es seguro. Reforzar la importancia de no tocarlo. 
+              p.mb-0 #[strong Metodología de aprendizaje.] Observación de imágenes: utilizar fotografías o ilustraciones para comprender que la apariencia de un objeto no permite determinar si es seguro. Reforzar la importancia de no tocarlo. 
             div
               h5 ¿Qué efectos producen? 
               p.mb-0 Identificar las consecuencias físicas, psicológicas, familiares y comunitarias de los accidentes, así como las limitaciones que estos riesgos generan para el acceso a los servicios de salud. 
-              p.mb-0 #[strong Metodología de aprendizaje:] Análisis de situaciones: presentar un caso ficticio que permita reconocer las consecuencias humanas y sociales, y reflexionar sobre la prevención. 
+              p.mb-0 #[strong Metodología de aprendizaje.] Análisis de situaciones: presentar un caso ficticio que permita reconocer las consecuencias humanas y sociales, y reflexionar sobre la prevención. 
       .col-xl-4.d-none.d-xl-block
         figure
           img(src="@/assets/curso/tema4/8.png", alt="" data-aos="zoom-in-down")
@@ -179,7 +179,7 @@
             .row.justify-content-center
               .col-lg-7
                 p.mb-0 Reconocer lugares donde podría existir contaminación por artefactos explosivos, especialmente territorios con antecedentes de enfrentamientos, presencia de grupos armados o alertas comunitarias. 
-                p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Lectura de escenarios: analizar mapas educativos e identificar zonas con antecedentes o reportes de riesgo, evitando señalar como seguros lugares que no hayan sido evaluados. 
+                p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Lectura de escenarios: analizar mapas educativos e identificar zonas con antecedentes o reportes de riesgo, evitando señalar como seguros lugares que no hayan sido evaluados. 
               .col-sm-8.col-lg-4
                 figure
                   img(src="@/assets/curso/tema4/10.png", alt="" data-aos="zoom-in-down")
@@ -187,7 +187,7 @@
             .row.justify-content-center
               .col-lg-7
                 p.mb-0 Identificar indicios de peligro, como advertencias comunitarias, señalizaciones, objetos abandonados sospechosos o evidencias de enfrentamientos. La ausencia de señales no significa que un lugar sea seguro. 
-                p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Identificación visual: analizar imágenes de situaciones simuladas para reconocer indicios de riesgo y explicar por qué debe evitarse el ingreso o acercamiento. 
+                p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Identificación visual: analizar imágenes de situaciones simuladas para reconocer indicios de riesgo y explicar por qué debe evitarse el ingreso o acercamiento. 
               .col-sm-8.col-lg-4
                 figure
                   img(src="@/assets/curso/tema4/11.png", alt="" data-aos="zoom-in-down")
@@ -202,7 +202,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema4/12.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El reconocimiento de las amenazas constituye el punto de partida para fortalecer la prevención y el autocuidado en territorios afectados por artefactos explosivos. En esta etapa, se busca que los participantes comprendan los peligros asociados a estos elementos, reconozcan sus posibles consecuencias y desarrollen una mayor conciencia sobre los riesgos que representan para la vida y la integridad de las personas. Este aprendizaje es fundamental para el personal de Misión Médica, especialmente durante el desarrollo de actividades sanitarias en zonas afectadas por el conflicto armado.
+        p.mb-0 La adopción de comportamientos seguros representa la aplicación práctica de los conocimientos adquiridos durante el proceso de formación. En esta etapa, se promueve el desarrollo de conductas responsables que permitan prevenir accidentes, evitar exposiciones innecesarias y responder adecuadamente ante situaciones de peligro. Para el personal de Misión Médica, estas acciones son esenciales para proteger su integridad, la de los pacientes y la de las comunidades, mediante decisiones prudentes, comunicación oportuna y cumplimiento de los procedimientos de seguridad establecidos.
     
     .bg-slider.bg-slider--2.p-4.mb-4
       SlyderA(tipo="b").p-4.bg-white.rounded-4.py-5
@@ -210,7 +210,7 @@
           .col-lg-7
             h5 ¿Qué es un camino o zona segura y cómo mantenerse seguro? 
             p Comprender la importancia de utilizar únicamente rutas y lugares evaluados, evitando atajos y desplazamientos hacia zonas desconocidas o con alertas de riesgo. 
-            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Análisis de recorridos: presentar un mapa ficticio para que los participantes identifiquen las rutas que requieren verificación y expliquen por qué no deben improvisar desplazamientos. 
+            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Análisis de recorridos: presentar un mapa ficticio para que los participantes identifiquen las rutas que requieren verificación y expliquen por qué no deben improvisar desplazamientos. 
           .col-sm-8.col-lg-4
             figure
               img(src="@/assets/curso/tema4/13.png", alt="" data-aos="zoom-in-down")
@@ -219,7 +219,7 @@
           .col-lg-7
             h5 ¿Qué hacer si se observa un artefacto explosivo? 
             p Reconocer que cualquier objeto sospechoso debe tratarse como peligroso. Es fundamental no tocarlo, no acercarse, evitar que otras personas se aproximen y comunicar el hallazgo desde un lugar seguro. 
-            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Estudio de casos: analizar una situación hipotética y seleccionar las conductas preventivas adecuadas, sin realizar prácticas de aproximación ni manipulación. 
+            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Estudio de casos: analizar una situación hipotética y seleccionar las conductas preventivas adecuadas, sin realizar prácticas de aproximación ni manipulación. 
           .col-sm-8.col-lg-4
             figure
               img(src="@/assets/curso/tema4/14.png", alt="" data-aos="zoom-in-down")
@@ -228,7 +228,7 @@
           .col-lg-7
             h5 ¿Qué hacer si se encuentra una víctima? 
             p Comprender que la atención debe priorizar la seguridad de quien auxilia y de las demás personas. No se debe ingresar a una zona posiblemente contaminada para efectuar un rescate improvisado; es necesario activar los servicios competentes. 
-            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Simulación de decisiones: analizar cómo comunicar una emergencia, solicitar asistencia especializada y coordinar la respuesta sanitaria sin exponerse a nuevos accidentes. 
+            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Simulación de decisiones: analizar cómo comunicar una emergencia, solicitar asistencia especializada y coordinar la respuesta sanitaria sin exponerse a nuevos accidentes. 
           .col-sm-8.col-lg-4
             figure
               img(src="@/assets/curso/tema4/15.png", alt="" data-aos="zoom-in-down")
@@ -237,7 +237,7 @@
           .col-lg-7
             h5 ¿Cómo cuidar a los demás? 
             p Promover la responsabilidad colectiva mediante la difusión de mensajes preventivos, la comunicación de riesgos y la orientación a familiares, compañeros y comunidades. 
-            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje:] Ejercicio comunicativo: elaborar mensajes sencillos de prevención dirigidos a una comunidad rural o a un equipo de salud que deba desplazarse por un territorio con alertas. 
+            p.mb-4.mb-lg-0 #[strong Metodología de aprendizaje.] Ejercicio comunicativo: elaborar mensajes sencillos de prevención dirigidos a una comunidad rural o a un equipo de salud que deba desplazarse por un territorio con alertas. 
           .col-sm-8.col-lg-4
             figure
               img(src="@/assets/curso/tema4/16.png", alt="" data-aos="zoom-in-down")

@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 1
-      h1 Misión médica
+      h1 Misión Médica
 
     img(src="@/assets/curso/tema1/1.png", alt="", data-aos="zoom-in-down")
     .row.justify-content-center.z-2
@@ -23,7 +23,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema1/2.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 La Misión Medica se define como el conjunto de bienes, instalaciones, instituciones, transporte terrestre, aéreo, fluvial y marítimo, equipos y materiales necesarios para llevar a cabo las actividades propias de la prestación de servicios de salud, tales como, asistencia sanitaria, salud preventiva, educación en salud, administración y apoyo en la prestación de los servicios de salud, atención prehospitalaria, hospitalaria y extramural, conformado a su vez, por el personal profesional de la salud y otras disciplinas, con vinculación laboral o civil, que ejercen funciones sanitarias, en el marco de la misión humanitaria en situaciones o zonas de conflicto armado u otras situaciones de violencia que afecten la seguridad pública, desastres naturales y otras calamidades.
+        p.mb-0 La Misión Médica se define como el conjunto de bienes, instalaciones, instituciones, transporte terrestre, aéreo, fluvial y marítimo, equipos y materiales necesarios para llevar a cabo las actividades propias de la prestación de servicios de salud, tales como, asistencia sanitaria, salud preventiva, educación en salud, administración y apoyo en la prestación de los servicios de salud, atención prehospitalaria, hospitalaria y extramural, conformado a su vez, por el personal profesional de la salud y otras disciplinas, con vinculación laboral o civil, que ejercen funciones sanitarias, en el marco de la misión humanitaria en situaciones o zonas de conflicto armado u otras situaciones de violencia que afecten la seguridad pública, desastres naturales y otras calamidades.
 
     .row.justify-content-center.align-items-center
       .col-lg-8
@@ -68,6 +68,10 @@
     #t_1_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.3 Deberes
 
+    p Son las responsabilidades éticas, humanitarias y normativas que orientan la actuación del personal sanitario durante la prestación de servicios de salud. Su cumplimiento busca garantizar una atención segura, imparcial y humanizada, proteger la dignidad de las personas y preservar el carácter humanitario de las actividades sanitarias, especialmente en situaciones de conflicto armado, violencia y emergencias. 
+
+    p.mb-4 De acuerdo con la Resolución 4481 de 2012, los principales deberes del personal sanitario son: 
+
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-sm-6.col-xl-5.d-none.d-xl-block
         figure
@@ -76,11 +80,17 @@
         .bg-slider.p-4
           SlyderA(tipo="b").p-4.bg-white.rounded-4.py-5
             div
-              h5 Brindar atención sin discriminación
+              h5 Brindar atención sin discriminación 
               p.mb-0 Atender a todas las personas sin distinción de origen, condición social, religión, nacionalidad o participación en un conflicto, priorizando exclusivamente las necesidades médicas. 
             div
               h5 Respetar y proteger a las personas 
               p.mb-0 Salvaguardar la vida, integridad y dignidad de los pacientes, heridos y enfermos, garantizando un trato humano y respetuoso. 
+            div
+              h5 Prestar asistencia humanitaria 
+              p.mb-0 Desarrollar acciones de búsqueda, recogida, atención y asistencia de personas heridas o enfermas, dentro de las condiciones de seguridad correspondientes. 
+            div
+              h5 Mantener la neutralidad 
+              p.mb-0 Abstenerse de participar en hostilidades o actuaciones que comprometan el carácter humanitario de la atención sanitaria. 
             div
               h5 Cumplir los principios éticos 
               p.mb-0 Actuar con responsabilidad, honestidad, respeto y compromiso profesional, procurando siempre el bienestar de las personas atendidas. 
@@ -90,6 +100,9 @@
             div
               h5 Evitar el uso indebido del emblema 
               p.mb-0 Utilizar el símbolo protector únicamente para los fines autorizados, evitando cualquier actividad que comprometa su significado humanitario. 
+            div
+              h5 Respetar las disposiciones de seguridad 
+              p.mb-0 Cumplir los protocolos de protección durante las actividades sanitarias y los desplazamientos, así como facilitar las verificaciones legalmente procedentes, respetando los derechos y garantías aplicables. 
 
     separador
 

@@ -37,15 +37,15 @@
       .col-lg-7
         p Es el conjunto de procedimientos y acciones coordinadas que se activan cuando se presenta una amenaza, incidente o infracción que afecta al personal sanitario, los pacientes, las instalaciones, los medios de transporte o la prestación de los servicios de salud. Su finalidad es proteger la vida, atender las consecuencias del evento, garantizar el reporte oportuno y facilitar la intervención de las instituciones competentes para prevenir nuevas afectaciones.
         .bg-primario-p10.p-4.rounded-4.py-3
-          p.mb-0 En Colombia, esta ruta se fundamenta en el Manual de Misión Médica, adoptado mediante la Resolución 4481 de 2012, y en las orientaciones posteriores del Ministerio de Salud y Protección Social. El paso a paso de la ruta es él es siguiente: 
+          p.mb-0 En Colombia, esta ruta se fundamenta en el Manual de Misión Médica, adoptado mediante la Resolución 4481 de 2012, y en las orientaciones posteriores del Ministerio de Salud y Protección Social. El paso a paso de la ruta es el siguiente:
 
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-12
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 6.
-          span Ruta de respuesta de la Misión Medica
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema5/4-mob.png", alt="La figura representa de manera secuencial la ruta de respuesta de la Misión Médica ante situaciones que puedan afectar la seguridad del personal sanitario y la continuidad de los servicios de salud. Su estructura vertical está organizada en seis recuadros de diferentes colores, conectados mediante flechas que indican el orden de las acciones. Cada recuadro contiene un número, un símbolo ilustrativo y una breve explicación que facilita la comprensión del procedimiento. En la parte inferior se destaca un mensaje relacionado con la protección de la vida y la atención sanitaria. En conjunto, la imagen resalta la importancia de actuar oportunamente, mantener la coordinación institucional y desarrollar acciones preventivas frente a posibles incidentes.")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema5/4.png", alt="La figura representa de manera secuencial la ruta de respuesta de la Misión Médica ante situaciones que puedan afectar la seguridad del personal sanitario y la continuidad de los servicios de salud. Su estructura vertical está organizada en seis recuadros de diferentes colores, conectados mediante flechas que indican el orden de las acciones. Cada recuadro contiene un número, un símbolo ilustrativo y una breve explicación que facilita la comprensión del procedimiento. En la parte inferior se destaca un mensaje relacionado con la protección de la vida y la atención sanitaria. En conjunto, la imagen resalta la importancia de actuar oportunamente, mantener la coordinación institucional y desarrollar acciones preventivas frente a posibles incidentes.")
+          span Ruta de respuesta de la Misión Médica
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema5/4-mob.png", alt="La figura describe seis pasos para responder ante incidentes o amenazas que afectan la atención sanitaria: identificar el incidente, proteger a las personas afectadas, comunicar la situación, registrar y reportar el evento, coordinar la respuesta institucional y realizar seguimiento para prevenir nuevos incidentes. La respuesta debe ser oportuna y coordinada, priorizando la protección de la vida y la continuidad de la atención en salud.")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema5/4.png", alt="La figura describe seis pasos para responder ante incidentes o amenazas que afectan la atención sanitaria: identificar el incidente, proteger a las personas afectadas, comunicar la situación, registrar y reportar el evento, coordinar la respuesta institucional y realizar seguimiento para prevenir nuevos incidentes. La respuesta debe ser oportuna y coordinada, priorizando la protección de la vida y la continuidad de la atención en salud.")
 
     .row.justify-content-center.mb-4.align-items-center.z-2
       .col-lg-8
@@ -56,11 +56,11 @@
                 img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
             .col-sm-8.col-lg-8
               h5 ¿Sabías qué?
-              p A continuación, se invita a ir al siguiente pódcast: 
+              p A continuación, lo invitamos a consultar el pódcast: 
               TarjetaAudio.mb-3(
-                texto="Misión Médica: cuidar la vida también exige protección"
+                texto="Misión Médica: prevenir el riesgo, proteger la vida y actuar a tiempo"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/33130237_CF01_podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
 
 </template>

@@ -124,6 +124,7 @@ figcaption, table caption
   background-color: $white
   &__texto
     color: $color-sistema-texto !important
+    font-style: normal !important
 
   .tarjeta-audio__input input[type=range]
     background-color: $color-acento-contenido !important
@@ -133,6 +134,10 @@ figcaption, table caption
 
   &__tiempo
     color: $color-sistema-texto !important
+
+.slyder-a__bullets__item
+  @media screen and (max-width: $bp-max-xs)
+    margin: 0 4px !important
 
 .slyder-a
   &__btn--sigt, &__btn--atrs

@@ -14,7 +14,7 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/intro.png", alt="" data-aos="zoom-in-down")
       .col-lg-8
-        p La Misión Médica en Colombia ha tenido un proceso de evolución normativa orientado a fortalecer la protección del personal sanitario, las instituciones y los medios destinados a la prestación de servicios de salud en contextos de conflicto armado, violencia y desastres naturales
+        p La Misión Médica en Colombia ha tenido un proceso de evolución normativa orientado a fortalecer la protección del personal sanitario, las instituciones y los medios destinados a la prestación de servicios de salud en contextos de conflicto armado, violencia y desastres naturales.
         .bg-primario-p10.p-4.rounded-4.py-3
           p.mb-0 El componente formativo Aplicación normativa y medidas de seguridad en Misión Médica orienta al aprendiz en la comprensión de la protección especial que requiere la atención en salud cuando se desarrolla en escenarios complejos, como situaciones de violencia, emergencias o contextos que pueden afectar la prestación segura de los servicios.
 

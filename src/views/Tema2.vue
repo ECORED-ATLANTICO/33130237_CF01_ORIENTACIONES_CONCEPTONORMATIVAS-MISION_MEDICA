@@ -85,7 +85,7 @@
       .col-lg-7
         p El Derecho Internacional Humanitario (DIH) surgió en el siglo XIX como respuesta a las consecuencias de los conflictos armados. Uno de los hechos que impulsó su creación fue la Batalla de Solferino, ocurrida en 1859, donde Henry Dunant, empresario suizo, presenció el sufrimiento de miles de soldados heridos sin atención médica.  
         .bg-primario-p10.rounded-4.p-4.py-3.mb-3
-          p.mb-0 Esta experiencia motivó la aprobación del primer Convenio de Ginebra en 1864, que estableció normas para proteger a los heridos en combate y la creación del Comité Internacional de Socorro, conocido en la actualidad como Comité Internacional de la Cruz Roja. (CICR,2016). 
+          p.mb-0 Esta experiencia motivó la aprobación del primer Convenio de Ginebra en 1864, que estableció normas para proteger a los heridos en combate y la creación del Comité Internacional de Socorro, conocido en la actualidad como Comité Internacional de la Cruz Roja. (CICR, 2016). 
         p.mb-0 Con el paso de los años y debido a los cambios en los conflictos armados, estas normas fueron ampliándose. Después de la Segunda Guerra Mundial, los Estados revisaron el sistema existente y, en 1949, aprobaron cuatro nuevos Convenios de Ginebra, que fortalecieron la protección de los heridos y enfermos, los náufragos, los prisioneros de guerra y, por primera vez en un convenio específico para protección a la población civil.  
 
     .row.justify-content-center
@@ -102,16 +102,16 @@
             tbody
               tr(style="background-color: #FFFFFF")
                 td #[strong I Convenio de Ginebra]
-                td(colspan="2") Protección de heridos en el campo de batalla
+                td(colspan="2") Protección de heridos en el campo de batalla.
               tr(style="background-color: #E8EFFE")
                 td #[strong II Convenio de Ginebra]
-                td(colspan="2") Tratamiento de los náufragos: víctimas de guerras navales
+                td(colspan="2") Tratamiento de los náufragos: víctimas de guerras navales.
               tr(style="background-color: #FFFFFF")
                 td #[strong III Convenio de Ginebra]
                 td(colspan="2") Tratamiento de los prisioneros de guerra.
               tr(style="background-color: #E8EFFE")
                 td #[strong IV Convenio de Ginebra]
-                td(colspan="2") Protección de población civil
+                td(colspan="2") Protección de población civil.
 
     .bg-terciario-t5.p-4.rounded-4.py-3.mb-5
       p.mb-0.text-center Más adelante, en 1977, se adoptaron dos protocolos adicionales que ampliaron estas garantías en los conflictos armados internacionales y no internacionales. (CICR,2016): 
@@ -130,7 +130,7 @@
             tbody
               tr(style="background-color: #FFFFFF")
                 td #[strong Protocolo Adicional I]
-                td(colspan="2") Unifica el derecho de la Haya y el Derecho de Ginebra. Modifica la protección de las víctimas en conflictos internacionales 
+                td(colspan="2") Unifica el derecho de La Haya y el Derecho de Ginebra. Modifica la protección de las víctimas en conflictos internacionales 
               tr(style="background-color: #E8EFFE")
                 td #[strong Protocolo Adicional II]
                 td(colspan="2") Aborda el Artículo 3 común a los convenios de Ginebra ampliando su aplicación a los conflictos armados no internacionales. 
@@ -138,26 +138,26 @@
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
         img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
-        h3.titulo-con-imagen__texto Aplicación del Derecho Internacional Humanitario- DIH 
+        h3.titulo-con-imagen__texto Aplicación del Derecho Internacional Humanitario - DIH 
 
     .bloque-texto-g.color-terciario.p-3.p-sm-4.p-md-5.mb-5
       .bloque-texto-g__img(
         :style="{'background-image': `url(${require_src('@/assets/curso/tema2/8.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El Derecho Internacional Humanitario se aplica exclusivamente en situaciones de conflicto armado, ya sean de carácter internacional (conflictos entre Estados) o no internacional (conflictos al interior de un Estado). El DIH no es aplicable en contextos de disturbios internos, tensiones sociales o situaciones de criminalidad y delincuencia común, en estos casos aplican los derechos humanos y las normas que contempla el Estado para su regulación. (CICR,2016). 
+        p.mb-0 El Derecho Internacional Humanitario se aplica exclusivamente en situaciones de conflicto armado, ya sean de carácter internacional (conflictos entre Estados) o no internacional (conflictos al interior de un Estado). El DIH no es aplicable en contextos de disturbios internos, tensiones sociales o situaciones de criminalidad y delincuencia común, en estos casos aplican los derechos humanos y las normas que contempla el Estado para su regulación. (CICR, 2016). 
 
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
         img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
-        h3.titulo-con-imagen__texto Finalidad del Derecho Internacional Humanitario- DIH 
+        h3.titulo-con-imagen__texto Finalidad del Derecho Internacional Humanitario - DIH 
 
     .bloque-texto-g.bloque-texto-g--inverso.color-primario.p-3.p-sm-4.p-md-5.mb-5
       .bloque-texto-g__img(
         :style="{'background-image': `url(${require_src('@/assets/curso/tema2/9.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 La finalidad del DIH radica en la protección de la vida, la integridad física y la dignidad de las personas afectadas por los conflictos armados. El DIH busca reducir el sufrimiento humano, poner límite al uso de medios y métodos de combate que ocasionan daños excesivos y establecer condiciones mínimas de respeto entre las partes en conflicto. Cabe resaltar que estas normas no tienen como propósito prohibir la guerra, sino regular su desarrollo, imponiendo límites claros a las acciones de los actores armados. (CICR,2016). 
+        p.mb-0 La finalidad del DIH radica en la protección de la vida, la integridad física y la dignidad de las personas afectadas por los conflictos armados. El DIH busca reducir el sufrimiento humano, poner límite al uso de medios y métodos de combate que ocasionan daños excesivos y establecer condiciones mínimas de respeto entre las partes en conflicto. Cabe resaltar que estas normas no tienen como propósito prohibir la guerra, sino regular su desarrollo, imponiendo límites claros a las acciones de los actores armados. (CICR, 2016). 
 
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
@@ -177,8 +177,8 @@
           .titulo-sexto.color-acento-contenido.mb-4
             h5 Figura 2.
             span Principios del Derecho Internacional Humanitario
-          img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/11-mob.png", alt="La figura presenta los principios fundamentales del Derecho Internacional Humanitario y su importancia para orientar la conducta de las partes en conflicto. Mediante cinco elementos relacionados, se destacan las disposiciones que buscan proteger a las personas, reducir el sufrimiento humano y establecer límites durante las hostilidades. La imagen incorpora una escena de asistencia humanitaria que refuerza el respeto por la vida. En conjunto, permite comprender cómo estos principios se complementan para disminuir las consecuencias de los enfrentamientos armados.")
-          img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema2/11.png", alt="La figura presenta los principios fundamentales del Derecho Internacional Humanitario y su importancia para orientar la conducta de las partes en conflicto. Mediante cinco elementos relacionados, se destacan las disposiciones que buscan proteger a las personas, reducir el sufrimiento humano y establecer límites durante las hostilidades. La imagen incorpora una escena de asistencia humanitaria que refuerza el respeto por la vida. En conjunto, permite comprender cómo estos principios se complementan para disminuir las consecuencias de los enfrentamientos armados.")
+          img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/11-mob.png", alt="La figura presenta los principios fundamentales del Derecho Internacional Humanitario y su importancia para orientar la conducta de las partes en conflicto. Mediante cinco elementos relacionados, se destacan las disposiciones que buscan proteger a las personas, reducir el sufrimiento humano y establecer límites durante las hostilidades. En conjunto, permite comprender cómo estos principios se complementan para disminuir las consecuencias de los enfrentamientos armados.")
+          img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema2/11.png", alt="La figura presenta los principios fundamentales del Derecho Internacional Humanitario y su importancia para orientar la conducta de las partes en conflicto. Mediante cinco elementos relacionados, se destacan las disposiciones que buscan proteger a las personas, reducir el sufrimiento humano y establecer límites durante las hostilidades. En conjunto, permite comprender cómo estos principios se complementan para disminuir las consecuencias de los enfrentamientos armados.")
 
     separador
     #t_2_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -292,7 +292,7 @@
       .col-lg-7
         p Estos instrumentos tienen distinta naturaleza jurídica: los Convenios y Protocolos son tratados; la Declaración Universal es una declaración internacional. Por tanto, no deben presentarse todos como leyes o resoluciones. 
         .bg-primario-p10.rounded-4.p-4.py-3
-          p.mb-0 En Colombia, los Convenios de Ginebra fueron aprobados mediante la Ley 5 de 1960 y el Protocolo II mediante la Ley 171 de 1994 
+          p.mb-0 En Colombia, los Convenios de Ginebra fueron aprobados mediante la Ley 5 de 1960 y el Protocolo II mediante la Ley 171 de 1994. 
 
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
@@ -407,11 +407,11 @@
                 img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
             .col-sm-8.col-lg-8
               h5 ¿Sabías qué?
-              p A continuación, se invita a ir al siguiente pódcast: 
+              p A continuación, lo invitamos a consultar el pódcast: 
               TarjetaAudio.mb-3(
                 texto="Misión Médica: cuidar la vida también exige protección"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/33130237_CF01_podcast_01.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
 
 
