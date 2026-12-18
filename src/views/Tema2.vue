@@ -114,7 +114,7 @@
                 td(colspan="2") Protección de población civil.
 
     .bg-terciario-t5.p-4.rounded-4.py-3.mb-5
-      p.mb-0.text-center Más adelante, en 1977, se adoptaron dos protocolos adicionales que ampliaron estas garantías en los conflictos armados internacionales y no internacionales. (CICR,2016): 
+      p.mb-0.text-center Más adelante, en 1977, se adoptaron dos protocolos adicionales que ampliaron estas garantías en los conflictos armados internacionales y no internacionales. (CICR, 2016): 
 
     .row.justify-content-center
       .col-lg-10.col-xl-8
@@ -130,7 +130,7 @@
             tbody
               tr(style="background-color: #FFFFFF")
                 td #[strong Protocolo Adicional I]
-                td(colspan="2") Unifica el derecho de La Haya y el Derecho de Ginebra. Modifica la protección de las víctimas en conflictos internacionales 
+                td(colspan="2") Unifica el derecho de La Haya y el Derecho de Ginebra. Modifica la protección de las víctimas en conflictos internacionales.
               tr(style="background-color: #E8EFFE")
                 td #[strong Protocolo Adicional II]
                 td(colspan="2") Aborda el Artículo 3 común a los convenios de Ginebra ampliando su aplicación a los conflictos armados no internacionales. 

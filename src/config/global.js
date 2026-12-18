@@ -427,7 +427,7 @@ export default {
       autores: [
         {
           nombre: 'Andrés Felipe Herrera Roldan',
-          cargo: 'Diseñadora de contenidos digitales',
+          cargo: 'Diseñador de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
