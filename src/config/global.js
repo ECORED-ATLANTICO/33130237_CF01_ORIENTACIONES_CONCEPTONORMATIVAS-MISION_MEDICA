@@ -413,7 +413,7 @@ export default {
         {
           nombre: 'Gloria Patricia Echavarría Yepes',
           cargo: 'Instructora',
-          centro: 'Centro de Servicios de Salud',
+          centro: 'Centro de Servicios de Salud - Regional Antioquia',
         },
         {
           nombre: 'Jair Enrique Coll Gallardo',

@@ -111,8 +111,8 @@
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 5.
           span Comportamientos seguros
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/5-mob.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/5.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, lse destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/5-mob.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, se destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/5.png", alt="La figura expone una representación visual de los comportamientos seguros que debe adoptar el personal sanitario durante el desarrollo de actividades de Misión Médica. En el centro se observa una escena de atención en salud en un entorno comunitario, rodeada de seis recuadros de diferentes colores que contienen símbolos, encabezados y explicaciones breves. La organización permite relacionar las conductas preventivas con situaciones que pueden presentarse durante la prestación de servicios sanitarios. En conjunto, se destaca la importancia de actuar responsablemente, reconocer posibles riesgos y fortalecer una cultura de prevención orientada a proteger la vida, la integridad y el bienestar de las personas. ")
 
     separador
     #t_4_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -195,7 +195,7 @@
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
         img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.png")
-        h3.titulo-con-imagen__texto Tercer momento: Adoptar comportamientos seguros 
+        h3.titulo-con-imagen__texto Tercer momento. Adoptar comportamientos seguros 
 
     .bloque-texto-g.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-4
       .bloque-texto-g__img(
