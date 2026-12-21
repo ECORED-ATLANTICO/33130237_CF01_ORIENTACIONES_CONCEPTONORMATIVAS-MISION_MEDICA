@@ -411,12 +411,12 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Nicolás Cruz',
-          cargo: 'Experto temático ',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Gloria Patricia Echavarría Yepes',
+          cargo: 'Instructora',
+          centro: 'Centro de Servicios de Salud',
         },
         {
-          nombre: 'Jair Coll Gallardo',
+          nombre: 'Jair Enrique Coll Gallardo',
           cargo: 'Evaluador instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
