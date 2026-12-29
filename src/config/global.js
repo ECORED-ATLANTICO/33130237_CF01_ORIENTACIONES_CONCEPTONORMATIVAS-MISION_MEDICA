@@ -80,7 +80,7 @@ export default {
           },
           {
             numero: '2.2',
-            titulo: 'Derechos Humanos',
+            titulo: 'Derechos humanos',
             hash: 't_2_2',
           },
           {

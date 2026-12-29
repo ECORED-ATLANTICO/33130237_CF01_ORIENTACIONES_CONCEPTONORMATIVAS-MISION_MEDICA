@@ -19,7 +19,7 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Fortaleciendo la planeación estratégica',
+      tema: 'Aplicación normativa y medidas de seguridad en Misión Médica',
       titulo: 'Cuestionario',
       introduccion:
         '<b> Objetivo:</b> verificar la comprensión de los conceptos, principios y relaciones desarrollados en el componente formativo, mediante la identificación, comprensión y aplicación conceptual de los fundamentos de la aplicación normativa y medidas de seguridad en Misión Médica.',
